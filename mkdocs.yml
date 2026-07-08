@@ -98,6 +98,7 @@ nav:
       - Animation: animation.md
       - Tilemap: tilemap.md
       - Dialogue: dialogue.md
+      - Y-sort: ysort.md
   - API reference:
       - Core:
           - nim2d: api/nim2d.md
@@ -135,4 +136,5 @@ nav:
           - animation: api/animation.md
           - tilemap: api/tilemap.md
           - dialogue: api/dialogue.md
+          - ysort: api/ysort.md
           - physics: api/physics.md

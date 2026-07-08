@@ -31,3 +31,7 @@ elif defined(windows):
   linkSdl(getEnv("NIM2D_SDL_PREFIX", "C:/sdl3"))
 elif defined(linux):
   linkSdl(getEnv("NIM2D_SDL_PREFIX", "/usr/local"))
+# begin Nimble config (version 2)
+when withDir(thisDir(), system.fileExists("nimble.paths")):
+  include "nimble.paths"
+# end Nimble config

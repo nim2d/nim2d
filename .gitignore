@@ -53,3 +53,6 @@ examples/tilemap/atlas/*
 # Local-only example directories, not part of the tracked tree.
 examples/danmaku/
 examples/games/
+nimble.develop
+nimble.paths
+nimbledeps
