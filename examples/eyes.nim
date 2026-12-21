@@ -5,7 +5,7 @@ const
   W = 530
   H = 400
 
-let n2d=
+let n2d =
   newNim2d("nim2d - eyes", 100, 100, W.cint, H.cint, (0'u8, 0'u8, 0'u8, 255'u8))
 
 n2d.draw = proc(nim2d: Nim2d) =
